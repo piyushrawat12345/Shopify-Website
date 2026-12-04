@@ -1,5 +1,3 @@
-# Shopify-Website
-
 # Shopify – E-commerce Website
 
 ## About the Project
@@ -23,11 +21,9 @@ Shopify is an e-commerce website designed to provide users with a smooth and use
 
 - React.js
 - JavaScript
-- HTML5
 - Tailwind CSS
 - Redux Toolkit
 - React Router DOM
-- Node.js
 - Express.js
 - MongoDB
 
@@ -60,7 +56,7 @@ Shopify/
 ### 1. Clone the Repository
 
 ```bash
-git clone 
+git clone https://github.com/piyushrawat12345/Shopify-Website.git
 ```
 
 ### 2. Navigate to the Project
@@ -100,7 +96,5 @@ npm run dev
 - Order management
 - Product search and filtering
 - Admin dashboard
-
-## License
 
 This project is created for learning and educational purposes.
